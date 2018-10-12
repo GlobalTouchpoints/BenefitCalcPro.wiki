@@ -1,3 +1,3 @@
-![](https://docs.google.com/spreadsheets/d/1JYoghrLqVuMlfLAISueQW38ACMr1G34zAN6F1qi3OFg/edit#gid=0)
-
 Welcome to the BenefitCalcPro wiki!
+
+![Agile Spring Planning](https://drive.google.com/open?id=1bWlhS3pnX7pb69rQDcgXIFyzJ21ErRHF)
