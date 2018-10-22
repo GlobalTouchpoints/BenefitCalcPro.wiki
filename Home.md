@@ -1,4 +1,4 @@
-Welcome to the BenefitCalcPro wiki!
+Welcome to the BenefitCalcPro Design wiki!
 
 [Business Flow Diagram](https://drive.google.com/file/d/1lNuH5fi7ssePFQ5sgFvoo4-TneOvLdGH/view?usp=sharing)
 
